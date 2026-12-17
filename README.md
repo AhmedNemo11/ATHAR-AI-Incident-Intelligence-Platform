@@ -48,7 +48,10 @@ git commit -m "Initial ATHAR AI MVP"
 
 ## Planned next steps
 1. Replace TF-IDF with multilingual sentence embeddings.
-2. Add time/location-aware incident correlation.
-3. Add explainable risk scoring with calibrated, evaluated labels.
-4. Add evidence image analysis.
-5. Add tests, Docker, authentication, and deployment.
+
+## Live Demao   
+https://athar-ai-incident-intelligence-platform-477jg9zb3phue2imk7c9ja.streamlit.app/
+3. Add time/location-aware incident correlation.
+4. Add explainable risk scoring with calibrated, evaluated labels.
+5. Add evidence image analysis.
+6. Add tests, Docker, authentication, and deployment.
